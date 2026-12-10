@@ -1,0 +1,36 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Instala Lua 5.4.7
+        run: |
+          curl -sL -o /tmp/lua-5.4.7.tar.gz https://www.lua.org/ftp/lua-5.4.7.tar.gz
+          tar --no-same-owner -xzf /tmp/lua-5.4.7.tar.gz -C /tmp
+          cd /tmp/lua-5.4.7 && make linux
+          sudo make install INSTALL_TOP=/usr/local
+          lua -v
+      - name: Testes
+        run: make test
+      - name: Demo
+        run: ./bin/ara332 demo
+      - name: Versão
+        run: ./bin/ara332 --version
+      - name: Servidor web (fumaça)
+        run: |
+          ./bin/ara332 serve --port 3320 &
+          SRV=$!
+          sleep 3
+          curl -s -o /dev/null -w "GET /: %{http_code}\n" http://127.0.0.1:3320/
+          curl -s "http://127.0.0.1:3320/api/betti?complexo=toro"
+          echo
+          curl -s -o /dev/null -w "rota inválida: %{http_code}\n" http://127.0.0.1:3320/api/inexistente
+          kill $SRV
