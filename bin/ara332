@@ -1,0 +1,17 @@
+#!/bin/sh
+# ARA 332 — lançador: encontra o Lua 5.4 e executa a CLI.
+set -e
+DIR="$(cd "$(dirname "$0")/.." && pwd)"
+if command -v lua >/dev/null 2>&1; then
+  LUA_BIN="lua"
+elif [ -x "$HOME/lua-5.4/bin/lua" ]; then
+  LUA_BIN="$HOME/lua-5.4/bin/lua"
+elif [ -x "$HOME/lua-5.4.7/src/lua" ]; then
+  LUA_BIN="$HOME/lua-5.4.7/src/lua"
+elif [ -x /usr/local/bin/lua ]; then
+  LUA_BIN="/usr/local/bin/lua"
+else
+  echo "Lua 5.4 não encontrado. Instale o Lua 5.4 (veja o README) e tente novamente." >&2
+  exit 1
+fi
+exec "$LUA_BIN" "$DIR/src/main.lua" "$@"
