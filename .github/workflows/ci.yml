@@ -19,7 +19,9 @@ jobs:
           sudo make install INSTALL_TOP=/usr/local
           lua -v
       - name: Testes
-        run: make test
+        run: |
+          chmod +x bin/ara332
+          make test
       - name: Demo
         run: ./bin/ara332 demo
       - name: Versão
