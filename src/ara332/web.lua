@@ -244,7 +244,7 @@ function Web.serve(porta)
     os.exit(1)
   end
   local function inicia_nc()
-    os.execute("(nc -l -k -p " .. porta .. " < " .. fifo .. " > " .. reqf
+    os.execute("(nc -l -s 127.0.0.1 -k -p " .. porta .. " < " .. fifo .. " > " .. reqf
       .. " & echo $! > " .. pidf .. ")")
     dorme(0.2)
     local txt = ler_arquivo(pidf)
