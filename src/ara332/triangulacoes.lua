@@ -132,7 +132,7 @@ end
 -- Catálogo: nome -> {função, rótulo, descrição}.
 Triangulacoes.catalogo = {
   esfera    = {Triangulacoes.esfera,    "esfera S²",             "bordo do tetraedro"},
-  toro      = {Triangulacoes.toro,      "grade 3x3 com lados identificados"},
+  toro      = {Triangulacoes.toro,      "toro T²",               "grade 3x3 com lados identificados"},
   klein     = {Triangulacoes.klein,     "garrafa de Klein",      "grade 3x3 com um lado invertido"},
   projetivo = {Triangulacoes.projetivo, "plano projetivo RP²",   "triangulação mínima, 6 vértices"},
   mobius    = {Triangulacoes.mobius,    "faixa de Möbius",       "tira 3x1 com torção"},
