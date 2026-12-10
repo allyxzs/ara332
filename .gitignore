@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.DS_Store
+ara332-serve-*.fifo
+ara332-serve-*.req
+ara332-serve-*.pid
