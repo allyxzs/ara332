@@ -1,3 +1,4 @@
+-- Linguagem principal: Lua.
 -- main.lua — ponto de entrada do ARA 332 (CLI).
 --
 -- ARA 332 — Topologia Computacional, por allyxzs.
