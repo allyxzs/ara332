@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="682" height="360" viewBox="0 0 682 360">
+<rect x="0" y="0" width="682" height="360" fill="#ffffff"/>
+<text x="341" y="26" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#1a5276">Esfera S² — bordo do tetraedro</text>
+<text x="341" y="46" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#555555">V = 4, E = 6, F = 4, χ = 2, b = (1, 0, 1)</text>
+<polygon points="340,52 108,316 572,316" fill="#d6eaf8" fill-opacity="0.55" stroke="#1a5276" stroke-width="2"/>
+<polygon points="340,52 108,316 340,226" fill="#fdebd0" fill-opacity="0.55" stroke="#1a5276" stroke-width="2"/>
+<polygon points="340,52 572,316 340,226" fill="#d5f5e3" fill-opacity="0.55" stroke="#1a5276" stroke-width="2"/>
+<polygon points="108,316 572,316 340,226" fill="#fadbd8" fill-opacity="0.55" stroke="#1a5276" stroke-width="2"/>
+<circle cx="340" cy="52" r="14" fill="#1a5276"/>
+<text x="340" y="57" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="bold" fill="#ffffff">1</text>
+<circle cx="108" cy="316" r="14" fill="#1a5276"/>
+<text x="108" y="321" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="bold" fill="#ffffff">2</text>
+<circle cx="572" cy="316" r="14" fill="#1a5276"/>
+<text x="572" y="321" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="bold" fill="#ffffff">3</text>
+<circle cx="340" cy="226" r="14" fill="#1a5276"/>
+<text x="340" y="231" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="bold" fill="#ffffff">4</text>
+<text x="341" y="348" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#555555">cada aresta pertence a exatamente 2 triângulos — variedade fechada</text>
+</svg>
